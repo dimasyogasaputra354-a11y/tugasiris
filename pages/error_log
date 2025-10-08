@@ -1,0 +1,11 @@
+[21-Jun-2024 02:01:48 UTC] PHP Warning:  mysqli::mysqli(): (HY000/1045): Access denied for user 'sultasch_erapor'@'localhost' (using password: YES) in /home/sultasch/public_html/akademik/config/koneksi.php on line 9
+[21-Jun-2024 02:02:06 UTC] PHP Warning:  mysqli::mysqli(): (HY000/1045): Access denied for user 'sultasch_erapor'@'localhost' (using password: YES) in /home/sultasch/public_html/akademik/config/koneksi.php on line 9
+[21-Jun-2024 09:02:06 Asia/Jakarta] PHP Warning:  mysqli_query(): Couldn't fetch mysqli in /home/sultasch/public_html/akademik/pages/index.php on line 119
+[21-Jun-2024 09:02:06 Asia/Jakarta] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/sultasch/public_html/akademik/pages/index.php on line 120
+[21-Jun-2024 02:02:09 UTC] PHP Warning:  mysqli::mysqli(): (HY000/1045): Access denied for user 'sultasch_erapor'@'localhost' (using password: YES) in /home/sultasch/public_html/akademik/config/koneksi.php on line 9
+[29-Jun-2024 16:54:00 Asia/Jakarta] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, boolean given in /home/sultasch/public_html/akademik/pages/index.php on line 120
+[19-Jul-2024 23:49:12 Asia/Jakarta] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, boolean given in /home/sultasch/public_html/akademik/pages/index.php on line 120
+[11-Oct-2024 23:51:18 Asia/Jakarta] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, boolean given in /home/sultasch/public_html/akademik/pages/index.php on line 120
+[21-Feb-2025 00:49:01 Asia/Jakarta] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, boolean given in /home/sultasch/public_html/akademik/pages/index.php on line 120
+[21-Feb-2025 00:51:33 Asia/Jakarta] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, boolean given in /home/sultasch/public_html/akademik/pages/index.php on line 120
+[21-Feb-2025 00:53:34 Asia/Jakarta] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, boolean given in /home/sultasch/public_html/akademik/pages/index.php on line 120
